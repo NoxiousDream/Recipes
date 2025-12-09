@@ -1,0 +1,22 @@
+//
+//  RecipesApp.swift
+//  Recipes
+//
+//  Created by Артём Лёвин on 07-12-2025.
+//
+
+import SwiftUI
+import FirebaseCore
+
+@main
+struct RecipesApp: App {
+    init() {
+        FirebaseApp.configure()
+    }
+    
+    var body: some Scene {
+        WindowGroup {
+            MainView()
+        }
+    }
+}
